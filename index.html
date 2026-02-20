@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You, My Love</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loader" class="loader">
+        <div class="heart-container">
+            <svg class="heart" viewBox="0 0 32 32">
+                <path d="M16 28.216l-1.99-1.77C7.056 20.248 2 15.712 2 10.12 2 5.568 5.512 2 10.056 2c2.568 0 5.032 1.192 6.64 3.08A8.88 8.88 0 0123.336 2c4.544 0 8.056 3.568 8.056 8.12 0 5.592-5.056 10.128-12.01 16.336L16 28.216z"/>
+            </svg>
+        </div>
+    </div>
+
+    <main class="content-wrapper" id="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="floating-flowers" id="floating-flowers"></div>
+            <div class="hero-content">
+                <h1 class="fade-in">Every moment matters...</h1>
+                <p class="fade-in delay-1 italic">I'm so sorry, my love.</p>
+            </div>
+            <div class="scroll-indicator fade-in delay-2">
+                <span>Scroll to explore</span>
+                <div class="arrow"></div>
+            </div>
+        </section>
+
+        <!-- The Apology Section -->
+        <section class="apology-section container">
+            <div class="text-block">
+                <h2 class="reveal-text">I Made a Mistake</h2>
+                <p class="reveal-text">I know things have been difficult lately. I want you to know that you are the only one for me. My mistake was never about my love for you, but about my judgment. I value us more than anything.</p>
+            </div>
+        </section>
+
+        <!-- Photo Gallery -->
+        <section class="gallery-section container">
+            <div class="gallery-grid">
+                <div class="photo-card" data-tilt>
+                    <div class="card-inner">
+                        <img src="assets/photo1.jpg" alt="Our Memory 1">
+                        <div class="photo-overlay">
+                            <span>Your smile is my favorite view.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-card" data-tilt>
+                    <div class="card-inner">
+                        <img src="assets/photo2.jpg" alt="Our Memory 2">
+                        <div class="photo-overlay">
+                            <span>Thinking of you always.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-card" data-tilt>
+                    <div class="card-inner">
+                        <img src="assets/photo3.jpg" alt="Our Memory 3">
+                        <div class="photo-overlay">
+                            <span>Every flower reminds me of you.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-card" data-tilt>
+                    <div class="card-inner">
+                        <img src="assets/photo4.jpg" alt="Our Memory 4">
+                        <div class="photo-overlay">
+                            <span>Infinite love.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Surprise Letter -->
+        <section class="letter-section container">
+            <div class="envelope-wrapper" id="envelope">
+                <div class="envelope">
+                    <div class="flap"></div>
+                    <div class="body"></div>
+                    <div class="letter">
+                        <div class="letter-content">
+                            <h3>My Dearest,</h3>
+                            <p>I hope you can find it in your heart to forgive me. I've been doing a lot of thinking, and I realize how much I hurt you. You're the most precious person in my life, and I never want to lose what we have.</p>
+                            <p>I promise to be better, to be more open, and to show you every day that you are my one and only.</p>
+                            <p class="signature">Forever yours,<br>❤️</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="envelope-hint">Click to open my letter</div>
+            </div>
+        </section>
+
+        <!-- Final Interactivty -->
+        <section class="final-section container">
+            <h2 class="reveal-text">Forgive me?</h2>
+            <div class="button-group">
+                <button id="yes-btn" class="btn btn-primary">Yes, I forgive you</button>
+                <button id="no-btn" class="btn btn-secondary">No</button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>&copy;Made with love for you by Lakshay Meghlan</p>
+        </footer>
+    </main>
+
+    <div id="celebration" class="celebration-overlay">
+        <canvas id="confetti-canvas"></canvas>
+        <div class="celebration-content">
+            <h2>Thank You! ❤️</h2>
+            <div class="bouquet-display">
+                <div class="bouquet-flowers">
+                    <span>🌻</span><span>🪷</span><span>🌸</span><span>🌻</span><span>🪷</span>
+                </div>
+                <div class="bouquet-wrap">🎀</div>
+            </div>
+            <p>I promise to make it up to you every single day.</p>
+            <button onclick="closeCelebration()" class="btn btn-primary">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
